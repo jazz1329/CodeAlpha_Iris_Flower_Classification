@@ -4,7 +4,7 @@
 [![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange.svg?logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
-A complete, production-grade Machine Learning and Data Science project for classifying Iris flower species (Setosa, Versicolor, and Virginica) based on physical characteristics. Built as part of the **CodeAlpha Data Science Internship**.
+A professional end-to-end Machine Learning project for Iris Flower Classification built using Python and Scikit-learn as part of the CodeAlpha Data Science Internship.
 
 ---
 
@@ -61,7 +61,7 @@ The project uses the classic **Fisher's Iris Dataset**:
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/CodeAlpha_Iris_Flower_Classification.git
+   git clone https://github.com/jazz1329/CodeAlpha_Iris_Flower_Classification.git
    cd CodeAlpha_Iris_Flower_Classification
    ```
 
@@ -127,6 +127,7 @@ CodeAlpha_Iris_Flower_Classification/
 │   └── species_distribution.png
 │
 ├── .gitignore                 # Standard Python gitignore rules
+├── LICENSE                    # MIT License details
 ├── notebook.ipynb             # Jupyter Notebook with full step-by-step pipeline
 ├── iris_classifier.py         # Utility module containing loading & helper functions
 ├── train_model.py             # Script to train, tune, compare, and serialize best model
@@ -185,7 +186,6 @@ Classification Confidence Distribution:
 ---
 
 ## 👤 Author
-* **Name**: Data Science Intern
-* **Internship**: CodeAlpha Data Science Internship (Project 1)
-* **GitHub**: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-* **LinkedIn**: [Your Profile Name](https://linkedin.com/in/YOUR_USERNAME)
+* **Name**: Jaskirat Singh
+* **GitHub**: [https://github.com/jazz1329](https://github.com/jazz1329)
+* **LinkedIn**: [https://www.linkedin.com/in/jaskirat-singh-b52149416/](https://www.linkedin.com/in/jaskirat-singh-b52149416/)
